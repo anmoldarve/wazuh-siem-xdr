@@ -4,7 +4,7 @@
 
 | Field | Detail |
 |---|---|
-| **Reporter** | Yash Paghada |
+| **Reporter** | Anmol Darve |
 | **Platform** | Wazuh v4.12 (Server) + v4.14.5 (Agent) |
 | **Server** | Ubuntu 26.04 LTS — IP: 192.168.1.24 |
 | **Agent** | Windows 11 Pro — WindowsAgent (ID: 001) |
